@@ -1,0 +1,50 @@
+{
+  "pace_kmh": 4.8,
+  "segments": [
+    {
+      "name": "Elm Street",
+      "distance_m": 600,
+      "shade_pct": 70,
+      "lighting": 4,
+      "sidewalk": true,
+      "slope_pct": 1,
+      "rest_stop": false
+    },
+    {
+      "name": "Market Square",
+      "distance_m": 450,
+      "shade_pct": 35,
+      "lighting": 5,
+      "sidewalk": true,
+      "slope_pct": 0,
+      "rest_stop": true
+    },
+    {
+      "name": "Riverside Path",
+      "distance_m": 1100,
+      "shade_pct": 85,
+      "lighting": 3,
+      "sidewalk": true,
+      "slope_pct": 2,
+      "rest_stop": false
+    },
+    {
+      "name": "Hill Steps",
+      "distance_m": 380,
+      "shade_pct": 55,
+      "lighting": 2,
+      "sidewalk": false,
+      "slope_pct": 9,
+      "rest_stop": false
+    },
+    {
+      "name": "Old Town Lane",
+      "distance_m": 520,
+      "shade_pct": 60,
+      "lighting": 4,
+      "sidewalk": true,
+      "slope_pct": 3,
+      "rest_stop": true
+    }
+  ]
+}
