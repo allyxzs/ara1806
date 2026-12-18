@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 380" width="760" height="380">
+<rect width="760" height="380" rx="18" fill="#170d06"/>
+<text x="40" y="42" fill="#f4f6fb" font-family="sans-serif" font-size="19" font-weight="700">Shade cover by segment (demo route)</text>
+<rect x="48.0" y="122.4" width="120.0" height="197.6" rx="8" fill="#fb923c"/>
+<text x="108.0" y="114.4" fill="#fb923c" font-family="sans-serif" font-size="14" font-weight="700" text-anchor="middle">70%</text>
+<text x="108.0" y="344" fill="#a7b0c2" font-family="sans-serif" font-size="13" text-anchor="middle">Elm</text>
+<rect x="184.0" y="221.2" width="120.0" height="98.8" rx="8" fill="#f43f5e"/>
+<text x="244.0" y="213.2" fill="#fb923c" font-family="sans-serif" font-size="14" font-weight="700" text-anchor="middle">35%</text>
+<text x="244.0" y="344" fill="#a7b0c2" font-family="sans-serif" font-size="13" text-anchor="middle">Market</text>
+<rect x="320.0" y="80.0" width="120.0" height="240.0" rx="8" fill="#fb923c"/>
+<text x="380.0" y="72.0" fill="#fb923c" font-family="sans-serif" font-size="14" font-weight="700" text-anchor="middle">85%</text>
+<text x="380.0" y="344" fill="#a7b0c2" font-family="sans-serif" font-size="13" text-anchor="middle">Riverside</text>
+<rect x="456.0" y="164.7" width="120.0" height="155.3" rx="8" fill="#f43f5e"/>
+<text x="516.0" y="156.7" fill="#fb923c" font-family="sans-serif" font-size="14" font-weight="700" text-anchor="middle">55%</text>
+<text x="516.0" y="344" fill="#a7b0c2" font-family="sans-serif" font-size="13" text-anchor="middle">Hill</text>
+<rect x="592.0" y="150.6" width="120.0" height="169.4" rx="8" fill="#fb923c"/>
+<text x="652.0" y="142.6" fill="#fb923c" font-family="sans-serif" font-size="14" font-weight="700" text-anchor="middle">60%</text>
+<text x="652.0" y="344" fill="#a7b0c2" font-family="sans-serif" font-size="13" text-anchor="middle">Old</text>
+</svg>
